@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jimmy Mutiso — Software Developer specializing in Laravel, ASP.NET Core, Vue.js, Flutter, and AL Business Central." />
+  <title>Jimmy Mutiso | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">JM<span class="dot">.</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <p class="hero__greeting">Hi there, I'm</p>
+      <h1 class="hero__name">Jimmy Mutiso</h1>
+      <h2 class="hero__title">Software Developer</h2>
+      <p class="hero__bio">
+        I'm a Software Developer dedicated to building innovative, scalable, and user-focused digital solutions
+        that improve productivity and deliver real value.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--outline">Get In Touch</a>
+      </div>
+      <div class="hero__social">
+        <a href="https://github.com/kimeu254" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/jimmy-mutiso" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:jimkimeu254@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-.9.732-1.636 1.636-1.636h.749L12 10.85l9.615-7.03h.749A1.636 1.636 0 0124 5.457z"/></svg>
+        </a>
+        <a href="tel:+254797497305" aria-label="Phone">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero__illustration" aria-hidden="true">
+      <div class="blob"></div>
+      <div class="code-card">
+        <div class="code-card__bar">
+          <span></span><span></span><span></span>
+        </div>
+        <pre class="code-card__body"><code><span class="c-key">class</span> <span class="c-cls">Developer</span> {
+  <span class="c-fn">name</span>() { <span class="c-key">return</span> <span class="c-str">'Jimmy'</span>; }
+  <span class="c-fn">role</span>() { <span class="c-key">return</span> <span class="c-str">'Software Dev'</span>; }
+  <span class="c-fn">stack</span>() {
+    <span class="c-key">return</span> [
+      <span class="c-str">'Laravel'</span>, <span class="c-str">'ASP.NET'</span>,
+      <span class="c-str">'Vue.js'</span>, <span class="c-str">'Flutter'</span>
+    ];
+  }
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">About Me</span>
+        <h2 class="section__title">Who I Am</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__avatar reveal">
+          <div class="avatar-placeholder">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+          </div>
+        </div>
+        <div class="about__text reveal">
+          <p>
+            I'm a Software Developer dedicated to building innovative, scalable, and user-focused digital
+            solutions. I enjoy transforming complex business requirements into efficient software that
+            improves productivity and delivers real value.
+          </p>
+          <p>
+            With experience in web applications, enterprise systems, and custom software development,
+            I focus on creating reliable, maintainable, and high-performing solutions that help
+            organizations achieve their goals. My stack spans <strong>Laravel</strong>,
+            <strong>ASP.NET Core</strong>, <strong>Vue.js</strong>, <strong>Flutter</strong>,
+            and <strong>AL Business Central</strong>.
+          </p>
+          <div class="about__facts">
+            <div class="fact">
+              <strong>10+</strong>
+              <span>Projects Shipped</span>
+            </div>
+            <div class="fact">
+              <strong>3+</strong>
+              <span>Tech Stacks</span>
+            </div>
+            <div class="fact">
+              <strong>Full</strong>
+              <span>Stack Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">What I Use</span>
+        <h2 class="section__title">Skills & Technologies</h2>
+      </div>
+      <div class="skills__grid">
+
+        <div class="skill-group reveal">
+          <div class="skill-group__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Backend</h3>
+          <ul>
+            <li>
+              <span class="skill-name">Laravel</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </li>
+            <li>
+              <span class="skill-name">ASP.NET Core</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </li>
+            <li>
+              <span class="skill-name">REST APIs</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <div class="skill-group__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Frontend</h3>
+          <ul>
+            <li>
+              <span class="skill-name">Vue.js</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+            </li>
+            <li>
+              <span class="skill-name">Flutter</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </li>
+            <li>
+              <span class="skill-name">HTML / CSS / JS</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal">
+          <div class="skill-group__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+          </div>
+          <h3>ERP & Tools</h3>
+          <ul>
+            <li>
+              <span class="skill-name">AL (Business Central)</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </li>
+            <li>
+              <span class="skill-name">MS Dynamics 365</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </li>
+            <li>
+              <span class="skill-name">Git / GitHub</span>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">My Work</span>
+        <h2 class="section__title">Featured Projects</h2>
+      </div>
+      <div class="projects__grid">
+
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__icon">🛒</div>
+            <div class="project-card__links">
+              <a href="https://retailpos.syncpointsol.com/" target="_blank" rel="noopener" aria-label="Live Demo — Retail POS" title="Retail POS Live">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://restopos.syncpointsol.com/" target="_blank" rel="noopener" aria-label="Live Demo — Restaurant POS" title="Restaurant POS Live">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v2a4 4 0 01-4 4H7a4 4 0 01-4-4V3z"/><path d="M3 9v11a1 1 0 001 1h16a1 1 0 001-1V9"/></svg>
+              </a>
+              <a href="https://github.com/kimeu254" target="_blank" rel="noopener" aria-label="View on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Cloud POS System</h3>
+          <p class="project-card__desc">
+            A comprehensive cloud-based point-of-sale platform supporting both retail and restaurant
+            operations. Features real-time inventory tracking, order management, sales analytics,
+            and multi-branch support.
+          </p>
+          <div class="project-card__tags">
+            <span>Laravel</span>
+            <span>Vue.js</span>
+            <span>MySQL</span>
+            <span>REST API</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__icon">🗓️</div>
+            <div class="project-card__links">
+              <a href="https://events.syncpointsol.com/" target="_blank" rel="noopener" aria-label="Live Demo" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/kimeu254" target="_blank" rel="noopener" aria-label="View on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Event Manager</h3>
+          <p class="project-card__desc">
+            A full-featured event management platform for creating, scheduling, and managing events.
+            Includes attendee registration, ticketing, notifications, and event reporting dashboards.
+          </p>
+          <div class="project-card__tags">
+            <span>Laravel</span>
+            <span>Vue.js</span>
+            <span>MySQL</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__icon">🎓</div>
+            <div class="project-card__links">
+              <a href="https://github.com/kimeu254" target="_blank" rel="noopener" aria-label="View on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Student Management System</h3>
+          <p class="project-card__desc">
+            A web-based academic management system built on AL for Business Central, handling student
+            records, enrollment, course assignments, and grade management. ASP.NET Core and Vue.js
+            power the portal side and integrations with external sites.
+          </p>
+          <div class="project-card__tags">
+            <span>AL Business Central</span>
+            <span>ASP.NET Core</span>
+            <span>Vue.js</span>
+            <span>SQL Server</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__icon">🏥</div>
+            <div class="project-card__links">
+              <a href="https://github.com/kimeu254" target="_blank" rel="noopener" aria-label="View on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">Healthcare Consultation System</h3>
+          <p class="project-card__desc">
+            A digital health platform connecting patients with healthcare providers for virtual
+            consultations, appointment scheduling, medical records management, and follow-up care.
+          </p>
+          <div class="project-card__tags">
+            <span>ASP.NET Core</span>
+            <span>Vue.js</span>
+            <span>MySQL</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <div class="project-card__icon">🏢</div>
+            <div class="project-card__links">
+              <a href="https://github.com/kimeu254" target="_blank" rel="noopener" aria-label="View on GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-card__title">ERP System</h3>
+          <p class="project-card__desc">
+            A comprehensive enterprise resource planning system built on AL for Business Central,
+            covering finance, inventory, procurement, and operations management. ASP.NET Core and
+            Vue.js provide a modern web portal and seamless integrations with external systems.
+          </p>
+          <div class="project-card__tags">
+            <span>AL Business Central</span>
+            <span>ASP.NET Core</span>
+            <span>Vue.js</span>
+            <span>SQL Server</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__tag">Get In Touch</span>
+        <h2 class="section__title">Let's Work Together</h2>
+        <p class="section__sub">
+          Have a project in mind or just want to say hi? My inbox is always open.
+        </p>
+      </div>
+      <div class="contact__cards reveal">
+        <a href="tel:+254797497305" class="contact-card">
+          <div class="contact-card__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          </div>
+          <h3>Phone</h3>
+          <p>+254 797 497 305</p>
+        </a>
+        <a href="mailto:jimkimeu254@gmail.com" class="contact-card">
+          <div class="contact-card__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-.9.732-1.636 1.636-1.636h.749L12 10.85l9.615-7.03h.749A1.636 1.636 0 0124 5.457z"/></svg>
+          </div>
+          <h3>Email</h3>
+          <p>jimkimeu254@gmail.com</p>
+        </a>
+        <a href="https://github.com/kimeu254" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-card__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          </div>
+          <h3>GitHub</h3>
+          <p>github.com/kimeu254</p>
+        </a>
+        <a href="https://www.linkedin.com/in/jimmy-mutiso" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-card__icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <h3>LinkedIn</h3>
+          <p>jimmy-mutiso</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Designed & built by <strong>Jimmy Mutiso</strong> &copy; 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
